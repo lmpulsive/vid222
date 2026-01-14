@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of React Video Composer",
+  "description": "A simple video editing tool to compose videos by arranging clips on a playlist. Users can add clips from a media bin to a timeline and preview the final composition.",
+  "requestFramePermissions": []
+}
